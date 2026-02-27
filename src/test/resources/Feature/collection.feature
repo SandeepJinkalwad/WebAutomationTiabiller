@@ -2,8 +2,7 @@
 
 
 Feature: Collection Search and View
-Background:
-  Given user is logged into the application
+Background:Given user is on login page
  
   Scenario: User searches and views collection details
 

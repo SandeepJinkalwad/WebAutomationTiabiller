@@ -2,7 +2,7 @@
 
 Feature: PostBilling Search
  Background:
-  Given user is logged into the application
+ Given user is on login page
   Scenario: User searches postbilling records
    
     When user navigates to postbilling

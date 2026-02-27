@@ -2,7 +2,7 @@
    
 Feature: ERA Search and Validation
  Background:
-  Given user is logged into the application
+Given user is on login page
  Scenario: User validates ERA balances and payment details
 
     When user navigates to ERA

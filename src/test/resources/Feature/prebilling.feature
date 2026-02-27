@@ -2,7 +2,7 @@
  
 Feature: PreBilling Search
   Background:
-  Given user is logged into the application
+Given user is on login page
   Scenario: User searches prebilling records
   
 

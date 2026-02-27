@@ -28,7 +28,7 @@ public class Collection
 	{
 		wait.until(ExpectedConditions.invisibilityOfElementLocated(By.className("MuiBackdrop-root")));
 		Wait.stabilizeUI(driver);
-		select=wait.until(ExpectedConditions.refreshed(ExpectedConditions.elementToBeClickable(By.xpath("(//button[@type='button']//a)[5]"))));
+		select=wait.until(ExpectedConditions.refreshed(ExpectedConditions.elementToBeClickable(By.xpath("//button[@aria-label='Collections']"))));
 		new Actions(driver).moveToElement(select).pause(Duration.ofMillis(100)).click().perform();
 //		.click();
 		//wait.until(ExpectedConditions.visibilityOfElementLocated(By.xpath("(//button[@type='button'])[2]"))).click();
@@ -86,8 +86,7 @@ public class Collection
 			for (WebElement o : opts) {
 				System.out.println(o.getText());
 			}
-			select=wait.until(ExpectedConditions.refreshed(ExpectedConditions.elementToBeClickable(By.xpath("//li[contains(.,'Patient')]"))));
-			select.click();
+			wait.until(ExpectedConditions.refreshed(ExpectedConditions.elementToBeClickable(By.xpath("//li[contains(.,'Patient')]")))).click();
 	}
 	public void paymenttype()
 	{

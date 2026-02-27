@@ -44,10 +44,11 @@ public class CreateClaim {
 	public  void practicename() 
 	{
 		
-		wait.until(ExpectedConditions.invisibilityOfElementLocated(By.className("MuiBackdrop-root")));
-		Wait.stabilizeUI(driver);
+		 wait.until(ExpectedConditions.invisibilityOfElementLocated(
+		            By.cssSelector(".MuiBackdrop-root")
+		    ));
 
-		wait.until(ExpectedConditions.refreshed(ExpectedConditions.elementToBeClickable(By.xpath("(//button[@class='MuiButtonBase-root MuiIconButton-root MuiIconButton-sizeMedium MuiAutocomplete-popupIndicator css-15ep634'])[1]")))).click();
+		wait.until(ExpectedConditions.refreshed(ExpectedConditions.elementToBeClickable(By.xpath("//input[@name='practiceName']")))).click();
 		
 		//UiStability.waitForUiToStabilize(driver, select);
 			//	select.click();
@@ -67,7 +68,10 @@ public class CreateClaim {
 
 	public void serviceLocation() 
 	{
-		
+		 wait.until(ExpectedConditions.invisibilityOfElementLocated(
+		            By.cssSelector(".MuiBackdrop-root")
+		    ));
+
 		wait.until(ExpectedConditions.visibilityOfElementLocated(By.xpath("//input[@name='hospitalName']"))).sendKeys("Growth");
 		List<WebElement> opts = driver.findElements(By.xpath("//*[@role='option']"));
 		for (WebElement o : opts) {
@@ -327,9 +331,10 @@ public void LOS1()
 	Wait.stabilizeUI(driver);
 	Wait.javascriptexecutor(driver, pro);
 	//pro.click();
-	
+	wait.until(ExpectedConditions.elementToBeClickable(By.xpath("(//input[@type='text'])[20]"))).sendKeys("9300");
+	wait.until(ExpectedConditions.elementToBeClickable(By.xpath("(//button[@type='button'])[33]"))).click();
 	select = wait.until(ExpectedConditions.visibilityOfElementLocated(By.xpath("(//button[contains(text(),'93000')])[1]")));
-	Wait.stabilizeUI(driver);
+
 	Wait.javascriptexecutor(driver, select);
 
 	act.sendKeys(Keys.ESCAPE).perform();

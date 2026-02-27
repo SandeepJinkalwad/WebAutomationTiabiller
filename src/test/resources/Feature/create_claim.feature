@@ -1,8 +1,8 @@
 @createClaim
 
 Feature: Create Claim
- Background:
-  Given user is logged into the application
+ Background:Given user is on login page
+
   Scenario: Create a claim successfully
  
   
